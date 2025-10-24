@@ -16,3 +16,4 @@ pnpm-debug.log*
 
 # build
 *.local
+git remote add origin https://github.com/Evelin0999/Landing-Page-Sena.git
